@@ -1,0 +1,18 @@
+---
+const url = import.meta.env.PUBLIC_CORE_API_BASE_URL;
+const response = await fetch(url + 'data')
+const result = await response.json();
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Web</title>
+	</head>
+	<body>
+		<h1>Ansiversa web: {result.message}</h1>
+	</body>
+</html>
